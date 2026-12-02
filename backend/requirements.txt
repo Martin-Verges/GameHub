@@ -1,0 +1,13 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+django-filter
+drf-spectacular
+django-cors-headers
+Pillow
+psycopg[binary]
+django-silk
+drf-spectacular-sidecar
+gunicorn
+dj-database-url
+whitenoise
